@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">HabitTracker</string>
+    <string name="all_habits">Все привычки</string>
+    <string name="active_habits">Активные</string>
+<string name="statistics">Статистика</string>
+<string name="add_habit">Добавить привычку</string>
+<string name="edit_habit">Редактировать привычку</string>
+<string name="habit_name">Название привычки</string>
+<string name="description">Описание</string>
+<string name="target_days">Целевые дни</string>
+<string name="habit_color">Цвет привычки</string>
+<string name="habit_active">Привычка активна</string>
+<string name="save">Сохранить</string>
+<string name="cancel">Отмена</string>
+<string name="delete">Удалить</string>
+<string name="mark_today">Отметить сегодня</string>
+<string name="marked">Отмечено</string>
+<string name="completed">Выполнено</string>
+<string name="streak">Серия</string>
+<string name="days">дней</string>
+<string name="progress">Прогресс</string>
+<string name="calendar">Календарь</string>
+<string name="total_completed">Всего выполнено</string>
+<string name="success_rate">Успешность</string>
+<string name="confirm_delete">Удалить привычку?</string>
+<string name="delete_message">Все данные будут удалены безвозвратно</string>
+<string name="yes">Да</string>
+<string name="no">Нет</string>
+</resources>
